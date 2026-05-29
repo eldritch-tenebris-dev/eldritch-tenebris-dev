@@ -54,9 +54,9 @@ Analytics dashboard for gas station management and operational insights.
 
 <div align="left">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEUUSERNAME&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=eldritch-tenebris-dev&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSERNAME&layout=compact&theme=transparent&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eldritch-tenebris-dev&layout=compact&theme=transparent&hide_border=true"/>
 
 </div>
 
@@ -66,7 +66,7 @@ Analytics dashboard for gas station management and operational insights.
 
 <div align="left">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEUUSERNAME&theme=github-compact&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eldritch-tenebris-dev&theme=github-compact&hide_border=true"/>
 
 </div>
 
@@ -113,6 +113,6 @@ Focused on:
 
 <div align="left">
 
-<img src="https://komarev.com/ghpvc/?username=SEUUSERNAME&color=grey&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=eldritch-tenebris-dev&color=grey&style=flat-square"/>
 
 </div>
