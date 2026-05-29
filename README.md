@@ -56,9 +56,7 @@ Analytics dashboard for gas station management and operational insights.
 
 <img src="https://img.shields.io/github/followers/eldritch-tenebris-dev?label=Followers&style=for-the-badge&logo=github&color=181717" />
 
-<img src="https://img.shields.io/github/stars/eldritch-tenebris-dev?label=Stars&style=for-the-badge&logo=github&color=181717" />
-
-<img src="https://img.shields.io/github/languages/top/eldritch-tenebris-dev?style=for-the-badge&color=181717" />
+<img src="https://img.shields.io/github/repos/eldritch-tenebris-dev?label=Repositories&style=for-the-badge&logo=github&color=181717" />
 
 </div>
 
